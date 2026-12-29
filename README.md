@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/photo.png" width="170" alt="Jalal Khan"/></p>
+
 <h1 align="center">Jalal Khan</h1>
 
 <p align="center"><b>I train teams on AI, then build the first working solution with them.</b><br/>
@@ -5,31 +7,59 @@ Founder, Gennoor Tech · Microsoft Certified Trainer · Claude Certified Archite
 
 <p align="center">
 <a href="https://www.gennoor.com"><img src="https://img.shields.io/badge/Website-0A2463?style=for-the-badge" alt="Website"/></a>
-<a href="https://www.gennoor.com/studio"><img src="https://img.shields.io/badge/Courses-0078D4?style=for-the-badge" alt="Courses"/></a>
 <a href="https://www.youtube.com/@GennoorTech"><img src="https://img.shields.io/badge/YouTube-C4302B?style=for-the-badge" alt="YouTube"/></a>
+<a href="https://www.udemy.com/user/jalal-khan-129/"><img src="https://img.shields.io/badge/Udemy-7B2FF2?style=for-the-badge" alt="Udemy"/></a>
 <a href="https://www.linkedin.com/in/lostspace003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="https://www.credly.com/users/jalal-khan.a7fdce6c"><img src="https://img.shields.io/badge/Certifications-B8860B?style=for-the-badge" alt="Certifications on Credly"/></a>
+<a href="mailto:jalalkhan@gennoor.com"><img src="https://img.shields.io/badge/Email-2E7D32?style=for-the-badge" alt="Email"/></a>
 </p>
 
-| 116 classes | 4.5 / 5 | 27 certifications | 15 courses | 240+ videos |
+| 116 classes | 4.5 / 5 | 27 certifications | 14 Udemy courses | 240+ videos |
 |:---:|:---:|:---:|:---:|:---:|
-| taught since January 2024 | from 740 survey responses | active, Microsoft and GitHub | on my own platform | on YouTube |
+| taught since January 2024 | from 740 survey responses | active, Microsoft and GitHub | 4.6 instructor rating | on YouTube |
 
-## Learn with me: free lab files
+## Cartoons that explain AI
 
-| Course | What you build |
+I write and animate short stories about AI. Click one to watch it on YouTube.
+
+| [<img src="assets/interview.jpg" width="270" alt="This interview was a trap"/>](https://youtu.be/Pd3HeaC4h7A) | [<img src="assets/may-i.jpg" width="270" alt="May I? A cartoon about a true story"/>](https://youtu.be/BEF4oozZQf4) | [<img src="assets/rattle-game.jpg" width="270" alt="Rattle as a 16-bit game"/>](https://youtu.be/WnWNtYPyRXo) |
+|:---:|:---:|:---:|
+| **This interview was a trap**<br/>A true hacking story | **May I?**<br/>The AI that asked permission 61,435 times | **AI must prove it**<br/>Rattle, told as a 16-bit game |
+
+My lessons are animated too. These are from **Claude for Finance**, which starts on YouTube on 4 January 2027 ([watch the trailer](https://youtu.be/lsZ8DBJKMZY)):
+
+| <img src="assets/anim-robot.gif" width="270" alt="A robot gives a wrong number"/> | <img src="assets/anim-street.gif" width="270" alt="A delivery truck on a cartoon street"/> | <img src="assets/anim-chart.gif" width="270" alt="A growing 3D bar chart"/> |
+|:---:|:---:|:---:|
+
+## What I automate
+
+| System | What it does |
 |---|---|
-| [Claude for Finance](https://github.com/lostspace003/claude-for-finance-course) | Ratios, forecasts and a month-end close, with Claude's mistakes caught |
-| [AI-500: Multi-Agent AI](https://github.com/lostspace003/ai-500-multi-agent-labs) | Multi-agent solutions on Azure |
-| [AI-103: Azure AI Agents](https://github.com/lostspace003/ai-103-azure-ai-agents-labs) | AI agents, built and shipped on Azure |
-| [AB-620: Copilot Studio](https://github.com/lostspace003/ab-620-copilot-studio-labs) | Agents in Microsoft Copilot Studio |
-| [Generative AI for Engineers](https://github.com/lostspace003/generative-ai-for-engineers-labs) | LLM API basics in Python |
-| [AI Agents That Run a Business](https://github.com/lostspace003/ai-agents-that-run-a-business-labs) | Business agents with Microsoft Foundry and Claude |
-| [Rattle](https://github.com/lostspace003/rattle-course) | Proofs that AI-written code is correct |
-| [Python for AI-102](https://github.com/lostspace003/python-for-ai102) | Only the Python the AI-102 labs need |
-| [Prompt Engineering with Ollama](https://github.com/lostspace003/prompt-engineering-ollama) | Prompting on your own PC, no API key |
+| **Course production line** | Turns a script into narration, animation, recorded labs, captions and published videos |
+| **AI content team** | Several agents research, write, review and publish. A draft that fails review is held back |
+| **Course platform** | [gennoor.com](https://www.gennoor.com): courses, labs, quizzes, payments, certificates and AI assistants, built with Claude Code on Azure |
+| **Your team's work** | I teach teams to automate network upgrades, billing, hiring and vulnerability management with Claude |
 
-## Things I have built
+<p align="center"><a href="https://www.gennoor.com"><img src="assets/website.jpg" width="640" alt="The gennoor.com home page"/></a></p>
+
+## Courses
+
+| Course | Watch | Free lab files |
+|---|:---:|:---:|
+| AI-500: Multi-Agent AI Solutions | [Udemy](https://www.udemy.com/course/ai-500-designing-and-implementing-multi-agent-ai-solutions-r/) · [Studio](https://www.gennoor.com/studio/ai-500) | [GitHub](https://github.com/lostspace003/ai-500-multi-agent-labs) |
+| AI-103: AI Agents on Azure | [Udemy](https://www.udemy.com/course/ai-103-build-and-ship-ai-agents-on-microsoft-azure/) · [Studio](https://www.gennoor.com/studio/ai-103) | [GitHub](https://github.com/lostspace003/ai-103-azure-ai-agents-labs) |
+| AB-620: Agents in Copilot Studio | [Udemy](https://www.udemy.com/course/ab-620-build-ai-agent-solutions-in-copilot-studio/) · [Studio](https://www.gennoor.com/studio/ab-620) | [GitHub](https://github.com/lostspace003/ab-620-copilot-studio-labs) |
+| Generative AI for Engineers | [Udemy](https://www.udemy.com/course/generative-ai-for-engineers-from-prompts-to-ai-agents/) · [Studio](https://www.gennoor.com/studio/genai-eng) | [GitHub](https://github.com/lostspace003/generative-ai-for-engineers-labs) |
+| AI Agents That Run a Business | [Udemy](https://www.udemy.com/course/ai-agents-that-run-a-business-microsoft-foundry-claude/) · [Studio](https://www.gennoor.com/studio/agent-ops) | [GitHub](https://github.com/lostspace003/ai-agents-that-run-a-business-labs) |
+| Real-Time AI on Microsoft Fabric | [Udemy](https://www.udemy.com/course/build-real-time-ai-on-microsoft-fabric/) · [Studio](https://www.gennoor.com/studio/build-real-time-ai-on-microsoft-fabric) | [GitHub](https://github.com/lostspace003/fabric-course) |
+| Rattle: Prove Your AI Code | [Studio](https://www.gennoor.com/studio/rattle) | [GitHub](https://github.com/lostspace003/rattle-course) |
+| Claude for Finance | [YouTube, from 4 January](https://www.youtube.com/playlist?list=PLTfXl-Yod_vo) | [GitHub](https://github.com/lostspace003/claude-for-finance-course) |
+
+Also on [Udemy](https://www.udemy.com/user/jalal-khan-129/): preparation for five Claude certifications, and short AI courses for executives and boards.
+
+Free notebooks: [Python for AI-102](https://github.com/lostspace003/python-for-ai102) and [Prompt Engineering with Ollama](https://github.com/lostspace003/prompt-engineering-ollama).
+
+## Open code
 
 - **[Copilot Studio to Azure SQL](https://github.com/lostspace003/copilot-studio-azure-sql-mcp)**: an MCP server with 12 tools that lets an agent query and update a database.
 - **[Banking document pipeline](https://github.com/lostspace003/azure-doc-intelligence-banking-pipeline)**: reads cheques, invoices, ID cards and KYC forms.
@@ -44,10 +74,6 @@ Founder, Gennoor Tech · Microsoft Certified Trainer · Claude Certified Archite
 - **AI and agents:** AI-103, AI-102, AI-200, AI-300, AB-620, DP-100, GH-600, GH-300
 - **Data and development:** DP-600, DP-700, DP-800, DP-420, PL-300, PL-400, AZ-204
 
-## Tools I work with
-
-Microsoft Foundry · Copilot Studio · MCP · Claude Code · Claude API · GitHub Copilot · LangGraph · Azure ML · Microsoft Fabric · Power BI · GitHub Actions · Python · SQL
-
 ## Work with me
 
-Team training, AI adoption, or a first working AI solution: **contact@gennoor.com**
+Team training, AI adoption, or a first working AI solution: **[jalalkhan@gennoor.com](mailto:jalalkhan@gennoor.com)**
