@@ -37,6 +37,7 @@ My lessons are animated too. These are from **Claude for Finance**, which starts
 |---|---|
 | **Course production line** | Turns a script into narration, animation, recorded labs, captions and published videos |
 | **AI content team** | Several agents research, write, review and publish. A draft that fails review is held back |
+| **Friday Signal** | [A weekly tech news show](https://www.youtube.com/@fridaysignal) in Hinglish. Its host's voice and animation are made with AI tools |
 | **Course platform** | [gennoor.com](https://www.gennoor.com): courses, labs, quizzes, payments, certificates and AI assistants, built with Claude Code on Azure |
 | **Your team's work** | I teach teams to automate network upgrades, billing, hiring and vulnerability management with Claude |
 
