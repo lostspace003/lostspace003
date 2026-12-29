@@ -29,7 +29,7 @@ I write and animate short stories about AI. Click one to watch it on YouTube.
 
 My lessons are animated too. These are from **Claude for Finance**, which starts on YouTube on 4 January 2027 ([watch the trailer](https://youtu.be/lsZ8DBJKMZY)):
 
-| <img src="assets/anim-robot.gif" width="270" alt="A robot gives a wrong number"/> | <img src="assets/anim-street.gif" width="270" alt="A delivery truck on a cartoon street"/> | <img src="assets/anim-chart.gif" width="270" alt="A growing 3D bar chart"/> |
+| <img src="assets/anim-robot.gif" width="235" alt="A robot gives a wrong number"/> | <img src="assets/anim-street.gif" width="235" alt="A delivery truck on a cartoon street"/> | <img src="assets/anim-chart.gif" width="235" alt="A growing 3D bar chart"/> |
 |:---:|:---:|:---:|
 
 ## Hear my AI voice
@@ -72,6 +72,16 @@ Free notebooks: [Python for AI-102](https://github.com/lostspace003/python-for-a
 - **[Multimodal RAG for banking](https://github.com/lostspace003/multimodal-rag-banking)**: answers questions from financial reports, charts and tables included, with sources.
 - **[Loan approval MLOps](https://github.com/lostspace003/azure-mlops-loan-approval)**: trains, tracks and releases a model with Azure ML and Azure DevOps.
 - **[Agent flow with human approval](https://github.com/lostspace003/copilot-studio-agent-flow)**: a Copilot Studio flow that waits for a person's decision.
+
+## My fixes to Microsoft's labs
+
+I run Microsoft's official labs from start to finish, and send back a fix when something breaks.
+
+| Contribution | What it does | Status |
+|---|---|:---:|
+| [Automated evaluation lab](https://github.com/MicrosoftLearning/mslearn-genaiops/pull/58) | Fixes a script that hid the test scores, and a setup step that failed | **Accepted by Microsoft** |
+| [GenAIOps labs (AI-300)](https://github.com/MicrosoftLearning/mslearn-genaiops/pull/46) | Clearer steps for setup, sign-in and permissions | In review |
+| [MLOps labs (AI-300)](https://github.com/MicrosoftLearning/mslearn-mlops/pull/61) | Corrected workflow examples and deployment steps | In review |
 
 ## Certifications
 
