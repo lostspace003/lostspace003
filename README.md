@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/photo.png" width="170" alt="Jalal Khan"/></p>
-
 <h1 align="center">Jalal Khan</h1>
 
 <p align="center"><b>AI Enablement and Adoption Lead</b><br/>
@@ -33,6 +31,10 @@ My lessons are animated too. These are from **Claude for Finance**, which starts
 
 | <img src="assets/anim-robot.gif" width="270" alt="A robot gives a wrong number"/> | <img src="assets/anim-street.gif" width="270" alt="A delivery truck on a cartoon street"/> | <img src="assets/anim-chart.gif" width="270" alt="A growing 3D bar chart"/> |
 |:---:|:---:|:---:|
+
+## Hear my AI voice
+
+**[▶ Play the sample](https://raw.githubusercontent.com/lostspace003/lostspace003/main/assets/ai-voice-sample.mp3)** (29 seconds). It is an AI copy of my own voice, made on my own computer. It narrates my courses.
 
 ## What I automate
 
