@@ -34,7 +34,7 @@ My lessons are animated too. These are from **Claude for Finance**, which starts
 
 ## Hear my AI voice
 
-**[▶ Play the sample](https://raw.githubusercontent.com/lostspace003/lostspace003/main/assets/ai-voice-sample.mp3)** (29 seconds). It is an AI copy of my own voice, made on my own computer. It narrates my courses.
+**[▶ Play the sample](https://cdn.jsdelivr.net/gh/lostspace003/lostspace003@main/assets/ai-voice-sample.mp3)** (29 seconds). It is an AI copy of my own voice, made on my own computer. It narrates my courses.
 
 ## What I automate
 
