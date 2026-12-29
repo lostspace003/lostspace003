@@ -2,8 +2,11 @@
 
 <h1 align="center">Jalal Khan</h1>
 
-<p align="center"><b>I train teams on AI, then build the first working solution with them.</b><br/>
-Founder, Gennoor Tech · Microsoft Certified Trainer · Claude Certified Architect · Mumbai, India</p>
+<p align="center"><b>AI Enablement and Adoption Lead</b><br/>
+Founder and CEO, Gennoor Tech · Microsoft Certified Trainer · Claude Certified Architect · Mumbai, India</p>
+
+<p align="center">Most companies have bought AI tools. Far fewer use them well every day. That gap is my work.<br/>
+I train the team, build the first working solution with them, and leave behind something they can run themselves.</p>
 
 <p align="center">
 <a href="https://www.gennoor.com"><img src="https://img.shields.io/badge/Website-0A2463?style=for-the-badge" alt="Website"/></a>
